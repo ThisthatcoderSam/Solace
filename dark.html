@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Solace — Dark Academia</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body class="dark-mode">
+
+    <div class="grain"></div>
+
+    <nav class="navbar">
+
+        <h1 class="logo">Solace</h1>
+
+        <ul>
+            <li>
+                <a href="about.html">About</a>
+            </li>
+        </ul>
+
+    </nav>
+
+    <section class="dark-hero">
+
+        <div class="dark-left">
+
+            <p class="small-text">
+                Somewhere between healing and becoming.
+            </p>
+
+            <h1 class="main-heading">
+
+                Stories written<br>
+                in candlelight<br>
+                and survival.
+
+            </h1>
+
+            <p class="description">
+
+                A quiet archive of longing,
+                healing, grief, beauty,
+                and becoming.
+
+            </p>
+
+            <button class="explore-button" onclick="openArchive()">
+                Enter Archive
+            </button>
+
+        </div>
+
+    </section>
+
+    <script>
+
+        function openArchive() {
+
+            document.body.style.opacity = "0";
+
+            setTimeout(() => {
+
+                window.location.href = "archive.html";
+
+            }, 700);
+
+        }
+
+    </script>
+
+    <footer class="site-footer">
+
+        <h2>Solace</h2>
+
+        <p>
+            By Saumya Sharma
+        </p>
+
+        <span>
+            © 2026
+        </span>
+
+    </footer>
+
+
+
+</body>
+
+
+
+</html>
